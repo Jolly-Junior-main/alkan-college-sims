@@ -318,6 +318,80 @@ const htmlContent = `<!DOCTYPE html>
       text-align: left;
     }
 
+    /* PORTFOLIO CARD */
+    .portfolio-card {
+      background: #ffffff;
+      border: 1px solid #cbd5e1;
+      border-radius: 8px;
+      padding: 9px 11px;
+      box-shadow: 0 1px 3px rgba(0,0,0,0.03);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .portfolio-card .card-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      margin-bottom: 3px;
+      gap: 6px;
+    }
+
+    .portfolio-card h4 {
+      font-size: 8.5pt;
+      font-weight: 700;
+      color: #062667;
+      margin: 0;
+      line-height: 1.25;
+    }
+
+    .portfolio-card .category-badge {
+      font-size: 6.5pt;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.3px;
+      color: #0f766e;
+      background: #ccfbf1;
+      padding: 1.5px 6px;
+      border-radius: 8px;
+      white-space: nowrap;
+      border: 1px solid #99f6e4;
+    }
+
+    .portfolio-card .role-subtitle {
+      font-size: 7.2pt;
+      color: #b45309;
+      font-weight: 600;
+      margin-bottom: 3px;
+    }
+
+    .portfolio-card p {
+      font-size: 7.3pt;
+      color: #334155;
+      line-height: 1.35;
+      margin-bottom: 4px;
+      text-align: left;
+    }
+
+    .portfolio-card .tech-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 3px;
+      margin-top: 3px;
+    }
+
+    .portfolio-card .tech-pill {
+      font-size: 6.5pt;
+      background: #f1f5f9;
+      color: #475569;
+      border: 1px solid #e2e8f0;
+      padding: 1px 5px;
+      border-radius: 4px;
+      font-family: 'Consolas', monospace;
+      font-weight: 600;
+    }
+
     .badge-pill-small {
       display: inline-block;
       font-size: 7pt;
@@ -505,7 +579,8 @@ const htmlContent = `<!DOCTYPE html>
             <h5>Technology Partner</h5>
             <p>B2 Technologies</p>
             <span>Software Engineering &amp; Cloud Infrastructure Consultancy</span>
-            <span>Lead Engineer: Bahre ab Feleke (b4h1x0@gmail.com)</span>
+            <span>Lead Engineer: Bahre ab Feleke (+251 919 477 040 | b4h1x0@gmail.com)</span>
+            <span>Portfolio: <strong style="color: #062667;">bahreab-portfolio.pages.dev</strong></span>
           </div>
 
           <div class="meta-box">
@@ -902,6 +977,161 @@ const htmlContent = `<!DOCTYPE html>
       </div>
       <div style="font-size: 8pt; color: #64748b; margin-top: 4px;">
         Source Code: <a href="https://github.com/Jolly-Junior-main/alkan-college-sims" style="color: #062667;">github.com/Jolly-Junior-main/alkan-college-sims</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- PAGE 8: PROVEN TRACK RECORD & FEATURED WORKS (B2 TECHNOLOGIES PORTFOLIO) -->
+  <div class="page">
+    <h1 class="section-title">
+      9. Proven Track Record &amp; Featured Works
+      <span class="section-tag">B2 Technologies Portfolio Showcase</span>
+    </h1>
+
+    <p style="font-size: 8.3pt; color: #475569; margin-bottom: 9px; line-height: 1.4;">
+      B2 Technologies and Lead Systems Architect <strong>Bahreab Feleke</strong> bring deep engineering expertise delivering high-concurrency cloud systems, bespoke institutional portals, and real-time interactive digital platforms. Below are 6 reference projects from our verified engineering portfolio (<a href="https://bahreab-portfolio.pages.dev/" style="color: #062667; font-weight: 600; text-decoration: underline;">bahreab-portfolio.pages.dev</a>):
+    </p>
+
+    <div class="grid-2" style="margin-top: 4px; gap: 9px;">
+      <!-- Project 1: Belmo Living -->
+      <div class="portfolio-card">
+        <div>
+          <div class="card-head">
+            <h4>Belmo Living</h4>
+            <span class="category-badge">3D E-Commerce</span>
+          </div>
+          <div class="role-subtitle">Full-Stack Architect &amp; Creative Technologist</div>
+          <p>
+            Luxury interactive furniture showroom inspired by Apple's architectural product experiences. Features a 140-frame continuous scroll canvas scrubbing sequence, 50-frame spatial room metamorphosis, live 3D furniture customizer with real-time pricing and client specification PDF exports, and executive admin console.
+          </p>
+        </div>
+        <div class="tech-pills">
+          <span class="tech-pill">Next.js 14</span>
+          <span class="tech-pill">TypeScript</span>
+          <span class="tech-pill">Tailwind CSS</span>
+          <span class="tech-pill">Canvas 60fps</span>
+          <span class="tech-pill">3D Engine</span>
+        </div>
+      </div>
+
+      <!-- Project 2: B2 Technologies -->
+      <div class="portfolio-card">
+        <div>
+          <div class="card-head">
+            <h4>B2 Technologies Platform</h4>
+            <span class="category-badge">Cloud Architecture</span>
+          </div>
+          <div class="role-subtitle">Founder &amp; Principal Systems Architect</div>
+          <p>
+            Flagship enterprise corporate portal and technology solutions platform for B2 Technologies. Features obsidian glassmorphism aesthetics, dynamic 3D orbital architectural emblem with gyroscopic tilt interaction, 5 Core Pillars bento grid, Edge Cloud Mesh with multi-region failover, and interactive engineering topology inspector.
+          </p>
+        </div>
+        <div class="tech-pills">
+          <span class="tech-pill">React 19</span>
+          <span class="tech-pill">TypeScript</span>
+          <span class="tech-pill">Vite</span>
+          <span class="tech-pill">Cloudflare Mesh</span>
+          <span class="tech-pill">Zero-Trust</span>
+        </div>
+      </div>
+
+      <!-- Project 3: ALKAN College SIMS -->
+      <div class="portfolio-card">
+        <div>
+          <div class="card-head">
+            <h4>ALKAN College SIMS Portal</h4>
+            <span class="category-badge">Higher Education SIMS</span>
+          </div>
+          <div class="role-subtitle">Lead Systems Architect &amp; Full-Stack Developer</div>
+          <p>
+            Full-scale academic management system and institutional web platform for ALKAN College (serving 14,000+ alumni across Addis Ababa, Bahir Dar, and Dessie). Modeled after AAU SIMS, featuring 5 role-gated operational portals, online admissions wizard with document upload validation, real-time application tracker, and double-blind grading security.
+          </p>
+        </div>
+        <div class="tech-pills">
+          <span class="tech-pill">Next.js 16</span>
+          <span class="tech-pill">React 19</span>
+          <span class="tech-pill">Tailwind v4</span>
+          <span class="tech-pill">Prisma ORM</span>
+          <span class="tech-pill">D1 SQLite</span>
+        </div>
+      </div>
+
+      <!-- Project 4: Etege Hotel & Catering -->
+      <div class="portfolio-card">
+        <div>
+          <div class="card-head">
+            <h4>Etege Hotel &amp; Catering</h4>
+            <span class="category-badge">Hospitality &amp; QR</span>
+          </div>
+          <div class="role-subtitle">Full-Stack Web Architect</div>
+          <p>
+            Production-grade hospitality web application and interactive contactless QR menu system for historic Etege Hotel &amp; Catering in Addis Ababa. Features royal banquet packages, Amharic/English bilingual culinary menu with real-time dietary tags, interactive table QR dining experience, and automated multi-channel WhatsApp/Telegram quotation dispatching.
+          </p>
+        </div>
+        <div class="tech-pills">
+          <span class="tech-pill">Next.js 15</span>
+          <span class="tech-pill">TypeScript</span>
+          <span class="tech-pill">Tailwind CSS</span>
+          <span class="tech-pill">Contactless QR</span>
+          <span class="tech-pill">Telegram API</span>
+        </div>
+      </div>
+
+      <!-- Project 5: Tiricard Event Platform -->
+      <div class="portfolio-card">
+        <div>
+          <div class="card-head">
+            <h4>Tiricard Digital Invitations</h4>
+            <span class="category-badge">Event Tech &amp; RSVP</span>
+          </div>
+          <div class="role-subtitle">Full-Stack Engineer &amp; Creator</div>
+          <p>
+            Production web application for bespoke wedding and celebration invitations engineered with localized Ethiopian typography and aesthetics. Features guest RSVP telemetry, instant digital SMS/messaging delivery, animated themes, dynamic guest list management, and real-time attendance analytics.
+          </p>
+        </div>
+        <div class="tech-pills">
+          <span class="tech-pill">Next.js 15</span>
+          <span class="tech-pill">TypeScript</span>
+          <span class="tech-pill">Tailwind CSS</span>
+          <span class="tech-pill">Serverless</span>
+          <span class="tech-pill">RSVP Telemetry</span>
+        </div>
+      </div>
+
+      <!-- Project 6: SEMAYI Building Consulting PLC -->
+      <div class="portfolio-card">
+        <div>
+          <div class="card-head">
+            <h4>SEMAYI Building Consulting</h4>
+            <span class="category-badge">Civil Engineering Hub</span>
+          </div>
+          <div class="role-subtitle">Lead Web Architect &amp; UI/UX Designer</div>
+          <p>
+            Comprehensive corporate web platform and digital practice hub for SEMAYI Building Consulting PLC. Features 8 multidisciplinary engineering disciplines, an interactive parametric construction cost estimator supporting ETB and USD, formal client consultation intakes, and zero-JS edge rendering across 28 compiled routes for ultra-fast loading.
+          </p>
+        </div>
+        <div class="tech-pills">
+          <span class="tech-pill">Astro v5</span>
+          <span class="tech-pill">React 19</span>
+          <span class="tech-pill">TypeScript</span>
+          <span class="tech-pill">Zero-JS Edge</span>
+          <span class="tech-pill">Parametric Engine</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Verified Portfolio Footer Callout -->
+    <div style="margin-top: 14px; padding: 11px 16px; border: 1.5px solid #062667; border-radius: 10px; background: #f8fafc; display: flex; justify-content: space-between; align-items: center;">
+      <div>
+        <h4 style="font-size: 8.8pt; color: #062667; margin: 0 0 2px 0;">🌐 Direct Portfolio Verification &amp; Live Interactive Inspection</h4>
+        <p style="font-size: 7.7pt; color: #475569; margin: 0; line-height: 1.35;">
+          Review full live interactive applications, 28+ code repositories, and engineering benchmarks online:<br>
+          <strong>Official Portfolio:</strong> <a href="https://bahreab-portfolio.pages.dev/" style="color: #1b7a3e; text-decoration: underline; font-weight: 700;">https://bahreab-portfolio.pages.dev/</a>
+          &nbsp;|&nbsp; <strong>Lead Architect:</strong> Bahreab Feleke &nbsp;|&nbsp; <strong>Direct Contact:</strong> +251 919 477 040
+        </p>
+      </div>
+      <div style="text-align: right; min-width: 140px;">
+        <span class="badge-pill gold" style="font-size: 7.2pt; font-weight: 700; padding: 3px 10px;">VERIFIED PORTFOLIO</span>
       </div>
     </div>
   </div>
